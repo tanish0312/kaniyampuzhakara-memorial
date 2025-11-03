@@ -1,0 +1,249 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Kaniyampuzhakara Family Memorial</title>
+  <meta name="description" content="Kaniyampuzhakara Family memorial page — photos, dates, and a QR for the tombstone." />
+  <style>
+    :root{
+      --bg:#f7f6f4; --card:#ffffff; --muted:#6b6b6b; --accent:#2b5d4f;
+      --maxw:900px; font-family: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+    }
+    body{background:var(--bg); color:#111; margin:0; display:flex; align-items:center; justify-content:center; padding:36px 18px}
+    .wrap{width:100%; max-width:var(--maxw)}
+    header{background:linear-gradient(180deg, rgba(43,93,79,0.08), transparent); padding:28px; border-radius:16px; text-align:center}
+    h1{font-size:28px; margin:0 0 6px}
+    p.lead{margin:0;color:var(--muted)}
+    .main{margin-top:18px}
+    .grid{display:grid; grid-template-columns:repeat(auto-fit, minmax(240px,1fr)); gap:14px}
+    .card{background:var(--card); border-radius:12px; padding:14px; box-shadow:0 6px 18px rgba(12,12,12,0.06)}
+    .photo{width:100%; height:160px; border-radius:10px; object-fit:cover; background:linear-gradient(180deg,#e9e9e9,#f5f5f5); display:flex; align-items:center; justify-content:center; color:var(--muted)}
+    .name{font-weight:700; margin-top:10px}
+    .meta{color:var(--muted); font-size:14px}
+    footer{margin-top:22px; text-align:center; color:var(--muted)}
+
+    /* QR panel */
+    .qr-panel{display:flex; gap:12px; align-items:center; justify-content:center; margin-top:18px}
+    .qr-box{background:var(--card); padding:12px; border-radius:10px; text-align:center}
+    input.url{width:380px; max-width:60vw; padding:8px 10px; border-radius:8px; border:1px solid #ddd}
+    button.btn{background:var(--accent); color:#fff; border:0; padding:8px 12px; border-radius:8px; cursor:pointer}
+    .note{font-size:13px; color:var(--muted)}
+
+    /* responsive tweaks */
+    @media (max-width:520px){ h1{font-size:22px} .photo{height:140px} }
+    .member[role="button"]{cursor:pointer}
+    .member:focus{outline:3px solid rgba(43,93,79,0.18)}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <h1>Kaniyampuzhakara Family</h1>
+      <p class="lead">In loving memory — a family remembered, celebrated, and always with us.</p>
+    </header>
+
+    <main class="main">
+      <section class="card">
+        <h2 style="margin:0 0 10px">Family Memorial</h2>
+        <p class="note">Below are members of the Kaniyampuzhakara family and their dates of passing. Click a card to add a photo or short tribute locally (instructions below).</p>
+
+        <div class="grid" style="margin-top:12px">
+          <!-- Member cards -->
+          <div class="card member" data-name="K.M. ABRAHAM (Kunjavarachen Upadeshi)" role="button" tabindex="0">
+            <div class="photo" aria-hidden="true">Photo placeholder</div>
+            <div class="name">K.M. ABRAHAM (Kunjavarachen Upadeshi)</div>
+            <div class="meta">Age at passing: 73 — Date of passing: 2 Feb 1979</div>
+            <div class="meta" style="margin-top:8px; font-size:14px; color:#444">"Forever in our hearts."</div>
+          </div>
+
+          <div class="card member" data-name="ANNAMMA ABRAHAM" role="button" tabindex="0">
+            <div class="photo" aria-hidden="true">Photo placeholder</div>
+            <div class="name">ANNAMMA ABRAHAM</div>
+            <div class="meta">Age at passing: 85 — Date of passing: 10 Nov 1995</div>
+            <div class="meta" style="margin-top:8px; font-size:14px; color:#444">"Her kindness lives on."</div>
+          </div>
+
+          <div class="card member" data-name="K.A. SAMUEL (Samuelkutty)" role="button" tabindex="0">
+            <div class="photo" aria-hidden="true">Photo placeholder</div>
+            <div class="name">K.A. SAMUEL (Samuelkutty)</div>
+            <div class="meta">Age at passing: 72 — Date of passing: 4 Dec 2018</div>
+            <div class="meta" style="margin-top:8px; font-size:14px; color:#444">"A life of faith and family."</div>
+          </div>
+
+          <div class="card member" data-name="K.A. MATHEW (Joy)" role="button" tabindex="0">
+            <div class="photo" aria-hidden="true">Photo placeholder</div>
+            <div class="name">K.A. MATHEW (Joy)</div>
+            <div class="meta">Age at passing: 82 — Date of passing: 26 May 2020</div>
+            <div class="meta" style="margin-top:8px; font-size:14px; color:#444">"Joyous spirit—always remembered."</div>
+          </div>
+
+          <div class="card member" data-name="PRITTU SAMUEL" role="button" tabindex="0">
+            <div class="photo" aria-hidden="true">Photo placeholder</div>
+            <div class="name">PRITTU SAMUEL</div>
+            <div class="meta">Age at passing: 43 — Date of passing: 21 Dec 2024</div>
+            <div class="meta" style="margin-top:8px; font-size:14px; color:#444">"Gone too soon — forever loved."</div>
+          </div>
+
+          <div class="card member" data-name="ANNIE VARGHESE" role="button" tabindex="0">
+            <div class="photo" aria-hidden="true">Photo placeholder</div>
+            <div class="name">ANNIE VARGHESE</div>
+            <div class="meta">Age at passing: 51 — Date of passing: 26 Aug 2025</div>
+            <div class="meta" style="margin-top:8px; font-size:14px; color:#444">"Resting in peace."</div>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- QR / link panel -->
+      <section class="qr-panel">
+        <div class="qr-box">
+          <div style="font-weight:700; margin-bottom:8px">QR Code for tombstone</div>
+          <!-- Replace this initial value with your future hosted URL once you publish -->
+          <input class="url" id="siteUrl" value="https://kaniyampuzhakara-family-memorial.netlify.app" aria-label="Site URL for QR" />
+          <div style="margin-top:8px; display:flex; gap:8px; justify-content:center">
+            <button class="btn" id="genBtn">Generate QR</button>
+            <button class="btn" id="downloadBtn">Download PNG (high-res)</button>
+          </div>
+          <div id="qrd" style="margin-top:10px"></div>
+
+          <div style="margin-top:10px; text-align:center;">
+            <label class="note" style="display:block; margin-bottom:6px;">Or upload a photo for a member (local only)</label>
+            <input type="file" id="photoUploader" accept="image/*" />
+          </div>
+
+          <div class="note" style="margin-top:8px">Tip: Use the exact hosted URL you will publish. The QR below will be high-contrast and suitable for engraving or printing.</div>
+        </div>
+      </section>
+
+      <footer>
+        <div style="margin-top:18px; font-weight:600">Bible verse</div>
+        <div class="note" style="margin-top:6px">“The memory of the righteous will be a blessing.” — Proverbs 10:7</div>
+
+        <div style="margin-top:14px; font-size:13px; color:var(--muted)">
+          <strong>Notes & hosting</strong>: This single HTML file is ready to host on GitHub Pages or Netlify. Edit names, add photos, or change the URL used for the QR by opening this file in a text editor.
+        </div>
+      </footer>
+    </main>
+  </div>
+
+  <!-- Libraries: qrcodejs (CDN) -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+  <script>
+    // ---- Fixed and improved script ----
+    const qrd = document.getElementById('qrd');
+    const genBtn = document.getElementById('genBtn');
+    const downloadBtn = document.getElementById('downloadBtn');
+    const input = document.getElementById('siteUrl');
+    let qr;
+
+    function makeQR(url){
+      qrd.innerHTML = '';
+      // Create QR with a larger default size so rasterizing is sharper
+      qr = new QRCode(qrd, {
+        text: url,
+        width: 360,
+        height: 360,
+        colorDark : "#000000",
+        colorLight : "#ffffff",
+        correctLevel : QRCode.CorrectLevel.H
+      });
+    }
+
+    // initial
+    makeQR(input.value);
+
+    genBtn.addEventListener('click', ()=>{
+      const url = input.value.trim();
+      if(!url){
+        alert('Please enter the URL you will host the site at (e.g. https://your-site.netlify.app)');
+        return;
+      }
+      makeQR(url);
+    });
+
+    // Download QR as a high-resolution PNG
+    downloadBtn.addEventListener('click', ()=>{
+      const img = qrd.querySelector('img');
+      const svg = qrd.querySelector('svg');
+
+      // Helper to create a large PNG from an image source
+      function rasterizeSrc(src){
+        const tmp = new Image();
+        tmp.onload = function(){
+          // choose a large size for engraving: 2000x2000 px
+          const size = 2000;
+          const canvas = document.createElement('canvas');
+          canvas.width = size; canvas.height = size;
+          const ctx = canvas.getContext('2d');
+          ctx.fillStyle = '#fff'; ctx.fillRect(0,0,size,size);
+          // draw scaled to fill
+          ctx.drawImage(tmp, 0, 0, size, size);
+          const a = document.createElement('a');
+          a.href = canvas.toDataURL('image/png');
+          a.download = 'kaniyampuzhakara-qr.png';
+          document.body.appendChild(a); a.click(); a.remove();
+        };
+        tmp.crossOrigin = 'anonymous';
+        tmp.src = src;
+      }
+
+      if(img && img.src){
+        rasterizeSrc(img.src);
+        return;
+      }
+
+      if(svg){
+        const xml = new XMLSerializer().serializeToString(svg);
+        const svg64 = btoa(xml);
+        const imgsrc = 'data:image/svg+xml;base64,' + svg64;
+        rasterizeSrc(imgsrc);
+        return;
+      }
+
+      alert('Unable to find QR image to download — try regenerating with the Generate QR button.');
+    });
+
+    // Photo upload: store last uploaded data URL, then click a card to place it
+    const photoUploader = document.getElementById('photoUploader');
+    photoUploader.addEventListener('change', (e)=>{
+      const file = e.target.files[0];
+      if(!file) return;
+      const reader = new FileReader();
+      reader.onload = function(evt){
+        window.__uploadedImageDataUrl = evt.target.result;
+        alert('Photo uploaded. Now click a member card to place the photo there (it is stored only in this browser).');
+      };
+      reader.readAsDataURL(file);
+    });
+
+    // Make member cards clickable and keyboard-accessible
+    document.querySelectorAll('.member').forEach(card=>{
+      // click handler
+      card.addEventListener('click', ()=>{
+        // if the user uploaded an image, use that; otherwise prompt for a URL
+        const dataUrl = window.__uploadedImageDataUrl;
+        const url = dataUrl || prompt('Add a photo URL for ' + card.dataset.name + ' (or leave blank to keep placeholder)');
+        if(!url) return;
+        const imgEl = card.querySelector('.photo');
+        imgEl.innerHTML = '';
+        const i = document.createElement('img');
+        i.src = url; i.alt = card.dataset.name; i.style.width='100%'; i.style.height='160px'; i.style.borderRadius='10px'; i.style.objectFit='cover';
+        imgEl.appendChild(i);
+        // consume the uploaded image so it won't be placed into other cards by accident
+        window.__uploadedImageDataUrl = null;
+      });
+
+      // keyboard: Enter activates click
+      card.addEventListener('keydown', (e)=>{ if(e.key === 'Enter') card.click(); });
+    });
+  </script>
+
+  <!--
+    Quick notes:
+    - Save this as index.html
+    - Edit any text, dates, or the default QR URL directly in the file if you like.
+    - Uploaded photos are stored only in your browser session (they're not uploaded to the internet).
+  -->
+</body>
+</html>
